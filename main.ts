@@ -1,8 +1,11 @@
 import { lengthOfLongestSubstring } from "./functions";
 import { twoSum } from "./functions";
 
-var nums = [2, 7, 11, 15];
-var target = 9; 
 
-var result = twoSum(nums, target);
-console.log(`Indices of numbers that add up to ${target}:`, result);
+function testFunction<T extends any[], R>(fn: (...args: T) => R, args: T, description?: string) {
+    const result = fn(...args);
+    console.log(description ? `${description}: ${result}` : result);
+}
+
+
+testFunction(twoSum, [[2,7,11,15], 9], "twoSum ([2,7,11,15], 9)");
