@@ -8,4 +8,5 @@ function testFunction<T extends any[], R>(fn: (...args: T) => R, args: T, descri
 }
 
 
+// testFunction(twoSum, [[2,7,11,15], 9], "twoSum ([2,7,11,15], 9)");
 testFunction(twoSum, [[2,7,11,15], 9], "twoSum ([2,7,11,15], 9)");
